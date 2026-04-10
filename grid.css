@@ -1,0 +1,62 @@
+@media only screen and
+(min-width:200px) {
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(12, 150px);
+    gap: 20px;
+}
+
+.item {
+    background-color: rgb(165, 185, 168);
+    border: 1px solid rgb(46, 77, 53);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+}
+
+@media only screen and
+(min-width:768px) {
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(6, 150px);
+    gap: 20px;
+}
+
+.item {
+    background-color: rgb(255, 240, 250);
+    border: 1px solid rgb(79, 30, 58);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+}
+
+@media only screen and
+(min-width:1200px) {
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 150px);
+    gap: 20px;
+}
+
+.item {
+    background-color: aliceblue;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+}
